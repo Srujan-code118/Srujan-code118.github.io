@@ -1,0 +1,2164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Srujan Dombarkoppa | CSE Student & Developer</title>
+
+    <meta name="description" content="Explore the portfolio of Srujan Dombarkoppa, a Computer Science and Engineering student at REVA University interested in programming, software development and problem-solving.">
+
+    <meta name="author" content="Srujan Dombarkoppa">
+    <meta name="theme-color" content="#080d19">
+
+    <!-- SOCIAL SHARING METADATA -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Srujan Dombarkoppa | Developer Portfolio">
+    <meta property="og:description" content="CSE Student | Programmer | Problem Solver. Explore my projects, technical skills and learning journey.">
+    <meta property="og:site_name" content="Srujan Dombarkoppa Portfolio">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Srujan Dombarkoppa | Developer Portfolio">
+    <meta name="twitter:description" content="Computer Science student portfolio showcasing programming practice, projects and technical skills.">
+
+    <!-- CUSTOM SVG FAVICON -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2360a5fa'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='23' fill='%23080d19'/%3E%3Ctext x='50' y='65' font-family='Arial' font-size='49' font-weight='bold' text-anchor='middle' fill='url(%23g)'%3ESD%3C/text%3E%3C/svg%3E">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+           GLOBAL STYLES
+        ========================= */
+
+        :root {
+            --bg: #080d19;
+            --bg-secondary: #0b1220;
+            --surface: #101827;
+            --surface-light: #172237;
+
+            --primary: #60a5fa;
+            --secondary: #a78bfa;
+            --accent: #38bdf8;
+
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+
+            --border: rgba(148,163,184,0.13);
+            --gradient: linear-gradient(110deg, #60a5fa, #a78bfa);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::selection {
+            background: var(--primary);
+            color: white;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        button:focus-visible,
+        a:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 5px;
+            border-radius: 5px;
+        }
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+        .gradient-text {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(8,13,25,0.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 29px;
+        }
+
+        .nav-links a {
+            position: relative;
+            font-size: 13px;
+            color: var(--muted);
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+
+        .nav-links a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            height: 2px;
+            width: 100%;
+            background: var(--gradient);
+            border-radius: 5px;
+        }
+
+        .menu-btn {
+            display: none;
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+            min-height: 100svh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 125px 0 80px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 550px;
+            height: 550px;
+            right: -100px;
+            top: 5%;
+
+            background: rgba(59,130,246,0.15);
+            filter: blur(120px);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            left: -150px;
+            bottom: -100px;
+
+            background: rgba(139,92,246,0.1);
+            filter: blur(110px);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            align-items: center;
+            gap: 55px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            max-width: 680px;
+        }
+
+        .availability {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+
+            padding: 8px 15px;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+
+            background: rgba(16,24,39,0.8);
+            color: #a5f3c5;
+
+            font-size: 11px;
+            margin-bottom: 30px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(74,222,128,0.5);
+        }
+
+        .hero h1 {
+            font-size: clamp(44px, 5.8vw, 76px);
+            line-height: 1.12;
+            letter-spacing: -3.5px;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: clamp(16px, 2vw, 21px);
+            color: #cbd5e1;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            max-width: 580px;
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 32px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 12px 22px;
+            border-radius: 7px;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+            border: 1px solid transparent;
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text);
+            background: rgba(16,24,39,0.6);
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(59,130,246,0.2);
+        }
+
+        .scroll-indicator {
+            margin-top: 65px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            color: var(--muted);
+        }
+
+        /* =========================
+           TERMINAL VISUAL
+        ========================= */
+
+        .terminal-wrapper {
+            position: relative;
+            padding: 15px;
+        }
+
+        .terminal-glow {
+            position: absolute;
+            inset: 10%;
+            background: linear-gradient(
+                120deg,
+                rgba(59,130,246,0.25),
+                rgba(139,92,246,0.25)
+            );
+            filter: blur(70px);
+            z-index: -1;
+        }
+
+        .terminal {
+            background: #0d1525;
+            border: 1px solid rgba(96,165,250,0.23);
+            border-radius: 13px;
+            overflow: hidden;
+
+            box-shadow: 0 30px 90px rgba(0,0,0,0.4);
+
+            transition: 0.4s;
+        }
+
+        .terminal:hover {
+            transform: translateY(-7px);
+            border-color: rgba(96,165,250,0.55);
+        }
+
+        .terminal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: #151f32;
+            padding: 15px 18px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .terminal-controls {
+            display: flex;
+            gap: 7px;
+        }
+
+        .terminal-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .red { background: #fb7185; }
+        .yellow { background: #fbbf24; }
+        .green { background: #4ade80; }
+
+        .terminal-title {
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            color: var(--muted);
+        }
+
+        .terminal-body {
+            padding: 25px 22px;
+            font-family: 'Space Mono', monospace;
+            font-size: clamp(10px, 1.05vw, 12px);
+            line-height: 2.4;
+            color: #cbd5e1;
+            overflow-wrap: anywhere;
+        }
+
+        .terminal-line {
+            margin-bottom: 5px;
+        }
+
+        .terminal-prompt {
+            color: #4ade80;
+        }
+
+        .terminal-purple {
+            color: #c4b5fd;
+        }
+
+        .terminal-blue {
+            color: #93c5fd;
+        }
+
+        .terminal-orange {
+            color: #fdba74;
+        }
+
+        .terminal-string {
+            color: #86efac;
+        }
+
+        .terminal-muted {
+            color: #64748b;
+        }
+
+        .terminal-cursor {
+            display: inline-block;
+            width: 7px;
+            height: 14px;
+            background: var(--primary);
+            vertical-align: middle;
+            animation: blink 1s steps(2) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .terminal-footer {
+            padding: 12px 20px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            color: var(--muted);
+            font-family: 'Space Mono', monospace;
+            font-size: 9px;
+        }
+
+        /* =========================
+           GENERAL SECTION STYLES
+        ========================= */
+
+        section {
+            padding: 105px 0;
+            position: relative;
+        }
+
+        section:not(.hero)::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(90%, 1100px);
+            height: 1px;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(96,165,250,0.25),
+                rgba(167,139,250,0.25),
+                transparent
+            );
+        }
+
+        .section-label {
+            font-family: 'Space Mono', monospace;
+            color: var(--primary);
+            font-size: 11px;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(30px, 4vw, 43px);
+            letter-spacing: -1.7px;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .section-description {
+            max-width: 660px;
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 45px;
+        }
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about {
+            background: var(--bg-secondary);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 17px;
+        }
+
+        .learning-focus {
+            margin-top: 28px;
+        }
+
+        .learning-focus h3 {
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .focus-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .focus-item {
+            padding: 9px 14px;
+            border: 1px solid var(--border);
+            background: var(--surface-light);
+            color: #cbd5e1;
+            font-size: 11px;
+            border-radius: 6px;
+        }
+
+        .education-card {
+            padding: 30px;
+            border: 1px solid var(--border);
+            background: linear-gradient(145deg, #111d32, #111528);
+            border-radius: 13px;
+            transition: 0.3s;
+        }
+
+        .education-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+        }
+
+        .education-icon {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .education-card h3 {
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .education-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .semester {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 6px 13px;
+            background: rgba(96,165,250,0.1);
+            color: var(--primary);
+            border-radius: 30px;
+            font-size: 11px;
+        }
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .projects {
+            background: var(--bg);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            flex-direction: column;
+
+            min-height: 350px;
+            padding: 27px;
+
+            border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+
+            transition:
+                transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .project-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--gradient);
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(96,165,250,0.4);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.22);
+        }
+
+        .project-card:hover::before {
+            opacity: 1;
+        }
+
+        .project-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .project-icon {
+            height: 49px;
+            width: 49px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 10px;
+            background: linear-gradient(
+                135deg,
+                rgba(96,165,250,0.16),
+                rgba(167,139,250,0.16)
+            );
+
+            color: var(--primary);
+        }
+
+        .project-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .project-number {
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            color: #64748b;
+        }
+
+        .project-type {
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .project-card h3 {
+            font-size: 17px;
+            margin-bottom: 13px;
+            line-height: 1.5;
+        }
+
+        .project-card > p {
+            font-size: 12px;
+            line-height: 1.8;
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-bottom: 22px;
+        }
+
+        .tech-tag {
+            font-family: 'Space Mono', monospace;
+            font-size: 9px;
+            color: #b7c8df;
+            padding: 5px 9px;
+            background: var(--surface-light);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: auto;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--primary);
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            color: var(--secondary);
+            gap: 12px;
+        }
+
+        .project-note {
+            margin-top: auto;
+            padding-top: 15px;
+            border-top: 1px solid var(--border);
+            font-size: 11px;
+            color: var(--muted);
+        }
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills {
+            background: var(--bg-secondary);
+        }
+
+        .skill-categories {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            padding: 27px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            border-color: rgba(96,165,250,0.4);
+        }
+
+        .skill-category h3 {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .skill-category h3 span {
+            color: var(--primary);
+            margin-right: 9px;
+        }
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: var(--surface-light);
+            border: 1px solid var(--border);
+            padding: 10px 15px;
+            border-radius: 6px;
+            color: #cbd5e1;
+            font-size: 11px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* =========================
+           GOALS
+        ========================= */
+
+        .goals {
+            background: var(--bg);
+        }
+
+        .goal-card {
+            position: relative;
+            overflow: hidden;
+            padding: 38px;
+            border-radius: 14px;
+            border: 1px solid rgba(96,165,250,0.2);
+
+            background: linear-gradient(
+                120deg,
+                #111d32,
+                #17142e
+            );
+        }
+
+        .goal-card::after {
+            content: "";
+            position: absolute;
+            width: 260px;
+            height: 260px;
+            right: -100px;
+            top: -140px;
+            border-radius: 50%;
+            background: rgba(139,92,246,0.13);
+            filter: blur(70px);
+            pointer-events: none;
+        }
+
+        .goal-description {
+            position: relative;
+            z-index: 1;
+            max-width: 850px;
+            color: #b6c3d6;
+            font-size: 14px;
+        }
+
+        .goal-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .goal-point {
+            padding: 21px;
+            background: rgba(255,255,255,0.035);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 9px;
+        }
+
+        .goal-point span {
+            font-size: 23px;
+        }
+
+        .goal-point h4 {
+            font-size: 13px;
+            margin: 10px 0 5px;
+        }
+
+        .goal-point p {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            text-align: center;
+            background: var(--bg-secondary);
+        }
+
+        .contact .section-description {
+            margin: 0 auto 35px;
+        }
+
+        .github-card {
+            max-width: 570px;
+            margin: auto;
+            padding: 35px;
+
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            background: var(--surface);
+
+            transition: 0.3s;
+        }
+
+        .github-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .github-icon {
+            color: var(--primary);
+            margin-bottom: 17px;
+        }
+
+        .github-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.5;
+        }
+
+        .github-card h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .github-card p {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 23px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 27px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        footer span {
+            color: var(--primary);
+        }
+
+        /* =========================
+           BACK TO TOP
+        ========================= */
+
+        .back-to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 900;
+
+            width: 44px;
+            height: 44px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 9px;
+            border: 1px solid var(--border);
+
+            background: var(--surface-light);
+            color: var(--primary);
+
+            font-size: 21px;
+            cursor: pointer;
+
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+
+            transition: 0.3s;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* =========================
+           SCROLL REVEAL
+        ========================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition:
+                opacity 0.65s ease,
+                transform 0.65s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 950px) {
+
+            .hero-grid {
+                grid-template-columns: 1fr 0.85fr;
+                gap: 25px;
+            }
+
+            .hero h1 {
+                font-size: clamp(42px, 6vw, 62px);
+            }
+
+            .terminal-body {
+                font-size: 10px;
+            }
+
+            .project-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .about-grid {
+                gap: 30px;
+            }
+
+        }
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 700px) {
+
+            .container {
+                width: min(100% - 36px, 550px);
+            }
+
+            nav {
+                height: 68px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 68px;
+                left: 0;
+                width: 100%;
+
+                display: none;
+                flex-direction: column;
+                gap: 0;
+
+                padding: 12px 22px 20px;
+
+                background: #101827;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links li {
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links li:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 12px 4px;
+                font-size: 14px;
+            }
+
+            .nav-links a.active::after {
+                display: none;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 125px 0 75px;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .hero h1 {
+                font-size: clamp(43px, 11vw, 62px);
+                letter-spacing: -2.5px;
+            }
+
+            .hero h2 {
+                font-size: 17px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .scroll-indicator {
+                margin-top: 42px;
+            }
+
+            .terminal-wrapper {
+                padding: 5px;
+            }
+
+            .terminal-body {
+                font-size: 11px;
+                padding: 20px 15px;
+            }
+
+            section {
+                padding: 78px 0;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+                gap: 17px;
+            }
+
+            .project-card {
+                min-height: 320px;
+            }
+
+            .skill-categories {
+                grid-template-columns: 1fr;
+            }
+
+            .goal-card {
+                padding: 25px;
+            }
+
+            .goal-points {
+                grid-template-columns: 1fr;
+            }
+
+            .github-card {
+                padding: 26px;
+            }
+
+            .back-to-top {
+                right: 17px;
+                bottom: 17px;
+            }
+
+        }
+
+        /* SMALL MOBILE */
+
+        @media (max-width: 380px) {
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .terminal-body {
+                font-size: 9px;
+            }
+
+            .project-card {
+                padding: 22px;
+            }
+
+        }
+
+        /* REDUCED MOTION ACCESSIBILITY */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================= -->
+
+    <header>
+        <div class="container">
+
+            <nav aria-label="Main navigation">
+
+                <a href="#home" class="logo" aria-label="Srujan home">
+                    S<span>.</span>D
+                </a>
+
+                <button
+                    class="menu-btn"
+                    id="menuBtn"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks"
+                    type="button">
+                    ☰
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#goals">Goals</a></li>
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- =========================
+         HOME / HERO
+    ========================= -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <div class="hero-grid">
+
+                <!-- LEFT CONTENT -->
+
+                <div class="hero-content">
+
+                    <div class="availability">
+                        <span class="dot"></span>
+                        Computer Science Student
+                    </div>
+
+                    <h1>
+                        Hi, I'm
+                        <span class="gradient-text">Srujan</span><br>
+                        Dombarkoppa.
+                    </h1>
+
+                    <h2>
+                        CSE Student | Programmer | Problem Solver
+                    </h2>
+
+                    <p class="hero-description">
+                        Welcome to my portfolio! I'm passionate about
+                        programming, software development, and
+                        problem-solving. I'm continuously strengthening
+                        my technical skills, exploring new technologies,
+                        and building practical projects as I grow as a
+                        Computer Science student.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Projects →
+                        </a>
+
+                        <a
+                            href="https://github.com/Srujan-code118"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn btn-outline">
+                            Visit GitHub ↗
+                        </a>
+
+                    </div>
+
+                    <div class="scroll-indicator">
+                        SCROLL TO EXPLORE ↓
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT TERMINAL VISUAL -->
+
+                <div class="terminal-wrapper reveal">
+
+                    <div class="terminal-glow"></div>
+
+                    <div class="terminal">
+
+                        <div class="terminal-header">
+
+                            <div class="terminal-controls">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                            </div>
+
+                            <div class="terminal-title">
+                                srujan@developer:~
+                            </div>
+
+                            <span></span>
+
+                        </div>
+
+                        <div class="terminal-body">
+
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">srujan@portfolio</span>
+                                <span class="terminal-muted">:~$</span>
+                                whoami
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-string">
+                                    Srujan Dombarkoppa
+                                </span>
+                            </div>
+
+                            <br>
+
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">srujan@portfolio</span>
+                                <span class="terminal-muted">:~$</span>
+                                cat education.txt
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-blue">Degree:</span>
+                                B.Tech CSE
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-blue">University:</span>
+                                REVA University
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-blue">Semester:</span>
+                                03
+                            </div>
+
+                            <br>
+
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">srujan@portfolio</span>
+                                <span class="terminal-muted">:~$</span>
+                                ls skills/
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-purple">C</span>
+                                &nbsp;
+                                <span class="terminal-purple">Java</span>
+                                &nbsp;
+                                <span class="terminal-purple">HTML</span>
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-purple">CSS</span>
+                                &nbsp;
+                                <span class="terminal-purple">JavaScript</span>
+                            </div>
+
+                            <div class="terminal-line">
+                                <span class="terminal-purple">MySQL</span>
+                                &nbsp;
+                                <span class="terminal-purple">Git</span>
+                            </div>
+
+                            <br>
+
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">srujan@portfolio</span>
+                                <span class="terminal-muted">:~$</span>
+                                <span class="terminal-cursor"></span>
+                            </div>
+
+                        </div>
+
+                        <div class="terminal-footer">
+                            <span>UTF-8</span>
+                            <span>PORTFOLIO</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <div class="section-label">// ABOUT ME</div>
+
+            <h2 class="section-title">
+                A little about me.
+            </h2>
+
+            <p class="section-description">
+                Learning, experimenting, and improving one step at a time.
+            </p>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        I am a Computer Science and Engineering student
+                        interested in programming, software development,
+                        problem-solving, and learning new technologies.
+                    </p>
+
+                    <p>
+                        I am currently improving my programming skills
+                        through academic coursework, coding challenges,
+                        and practical projects. I enjoy exploring new
+                        concepts, understanding how things work, and
+                        applying my knowledge through code.
+                    </p>
+
+                    <p>
+                        My current academic learning focuses on
+                        Object-Oriented Programming using Java,
+                        Data Structures and Algorithms using C,
+                        and Database Management Systems using SQL.
+                    </p>
+
+                    <div class="learning-focus">
+
+                        <h3>Current Learning Areas</h3>
+
+                        <div class="focus-list">
+                            <span class="focus-item">OOP using Java</span>
+                            <span class="focus-item">DSA using C</span>
+                            <span class="focus-item">DBMS using SQL</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="education-card reveal">
+
+                    <div class="education-icon">🎓</div>
+
+                    <h3>
+                        B.Tech Computer Science and Engineering
+                    </h3>
+
+                    <p>REVA University</p>
+
+                    <span class="semester">
+                        3rd Semester
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PROJECTS
+    ========================= -->
+
+    <section class="projects" id="projects">
+
+        <div class="container">
+
+            <div class="section-label">// MY WORK</div>
+
+            <h2 class="section-title">
+                Projects & Practice.
+            </h2>
+
+            <p class="section-description">
+                A collection of my programming practice, learning
+                experiences, and collaborative development activities.
+            </p>
+
+            <div class="project-grid">
+
+
+                <!-- PROJECT 1 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+
+                        </div>
+
+                        <span class="project-number">01</span>
+
+                    </div>
+
+                    <div class="project-type">
+                        BEGINNER PROJECT
+                    </div>
+
+                    <h3>Hello World Repository</h3>
+
+                    <p>
+                        A beginner programming project demonstrating
+                        basic programming concepts and my initial
+                        experience with GitHub repository management.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span class="tech-tag">Programming</span>
+                        <span class="tech-tag">Git</span>
+                        <span class="tech-tag">GitHub</span>
+                    </div>
+
+                    <div class="project-note">
+                        Repository link to be added.
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M20 8v6"></path>
+                                <path d="M23 11h-6"></path>
+                            </svg>
+
+                        </div>
+
+                        <span class="project-number">02</span>
+
+                    </div>
+
+                    <div class="project-type">
+                        COLLABORATION ACTIVITY
+                    </div>
+
+                    <h3>Pair Programming & Collaboration</h3>
+
+                    <p>
+                        Practised collaborative development using
+                        GitHub and Visual Studio Code Live Share.
+                        Learned teamwork, code sharing, and
+                        collaborative development workflows.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span class="tech-tag">GitHub</span>
+                        <span class="tech-tag">VS Code</span>
+                        <span class="tech-tag">Live Share</span>
+                    </div>
+
+                    <div class="project-note">
+                        Collaborative learning activity.
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+
+                        <div class="project-icon">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"></path>
+                                <path d="m3 7 9 5 9-5"></path>
+                                <path d="M12 12v10"></path>
+                                <path d="m7.5 4.5 9 5"></path>
+                            </svg>
+
+                        </div>
+
+                        <span class="project-number">03</span>
+
+                    </div>
+
+                    <div class="project-type">
+                        DSA PRACTICE
+                    </div>
+
+                    <h3>LeetCode Solutions</h3>
+
+                    <p>
+                        A GitHub repository documenting my Data
+                        Structures and Algorithms practice,
+                        coding solutions, and continuous
+                        problem-solving journey.
+                    </p>
+
+                    <div class="tech-tags">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">DSA</span>
+                        <span class="tech-tag">Problem Solving</span>
+                    </div>
+
+                    <a
+                        href="https://github.com/Srujan-code118/leetcode-solutions"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+
+                        View GitHub Repository <span>↗</span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SKILLS
+    ========================= -->
+
+    <section class="skills" id="skills">
+
+        <div class="container">
+
+            <div class="section-label">// TECHNICAL SKILLS</div>
+
+            <h2 class="section-title">
+                Tools & Technologies.
+            </h2>
+
+            <p class="section-description">
+                Technologies and tools I have explored through
+                academic coursework, coding practice, and development.
+            </p>
+
+            <div class="skill-categories">
+
+
+                <div class="skill-category reveal">
+
+                    <h3>
+                        <span>⌨</span>
+                        Programming
+                    </h3>
+
+                    <div class="skills-grid">
+                        <span class="skill">C Programming</span>
+                        <span class="skill">Java</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-category reveal">
+
+                    <h3>
+                        <span>🌐</span>
+                        Web Development
+                    </h3>
+
+                    <div class="skills-grid">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-category reveal">
+
+                    <h3>
+                        <span>🗄</span>
+                        Database
+                    </h3>
+
+                    <div class="skills-grid">
+                        <span class="skill">MySQL</span>
+                        <span class="skill">SQL</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-category reveal">
+
+                    <h3>
+                        <span>🛠</span>
+                        Tools
+                    </h3>
+
+                    <div class="skills-grid">
+                        <span class="skill">Git</span>
+                        <span class="skill">GitHub</span>
+                        <span class="skill">Visual Studio Code</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         GOALS
+    ========================= -->
+
+    <section class="goals" id="goals">
+
+        <div class="container">
+
+            <div class="section-label">// WHAT'S NEXT</div>
+
+            <h2 class="section-title">
+                My Goals & Vision.
+            </h2>
+
+            <p class="section-description">
+                Building a strong foundation today for opportunities tomorrow.
+            </p>
+
+            <div class="goal-card reveal">
+
+                <p class="goal-description">
+                    My goal is to become a skilled software engineer
+                    by strengthening my programming fundamentals,
+                    improving problem-solving abilities, and building
+                    practical projects. I aim to continuously learn
+                    new technologies and secure a good software
+                    engineering opportunity after graduation.
+                </p>
+
+                <div class="goal-points">
+
+                    <div class="goal-point">
+
+                        <span>📚</span>
+
+                        <h4>Continuous Learning</h4>
+
+                        <p>
+                            Strengthen programming fundamentals
+                            and explore new technologies.
+                        </p>
+
+                    </div>
+
+                    <div class="goal-point">
+
+                        <span>⚡</span>
+
+                        <h4>Problem Solving</h4>
+
+                        <p>
+                            Improve logical thinking through
+                            Data Structures and Algorithms
+                            and coding challenges.
+                        </p>
+
+                    </div>
+
+                    <div class="goal-point">
+
+                        <span>🚀</span>
+
+                        <h4>Practical Development</h4>
+
+                        <p>
+                            Build useful projects and prepare
+                            for software engineering opportunities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================= -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="section-label">// GET IN TOUCH</div>
+
+            <h2 class="section-title">
+                Let's Connect.
+            </h2>
+
+            <p class="section-description">
+
+                I'm always interested in learning, sharing ideas,
+                and connecting with people who are passionate about
+                technology and software development. Feel free to
+                explore my work or connect with me through GitHub.
+
+            </p>
+
+            <div class="github-card reveal">
+
+                <div class="github-icon">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+
+                </div>
+
+                <h3>Srujan Dombarkoppa</h3>
+
+                <p>
+                    B.Tech Computer Science and Engineering<br>
+                    REVA University
+                </p>
+
+                <a
+                    href="https://github.com/Srujan-code118"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary">
+
+                    Visit My GitHub Profile ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                Designed & Built by
+                <span>Srujan Dombarkoppa</span>
+            </p>
+
+            <p>
+                © <span id="year"></span> All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         BACK TO TOP
+    ========================= -->
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top">
+
+        ↑
+
+    </button>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        // ELEMENT REFERENCES
+
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+        const backToTop = document.getElementById("backToTop");
+
+        const navItems = document.querySelectorAll(".nav-links a");
+        const sections = document.querySelectorAll("section[id]");
+        const revealElements = document.querySelectorAll(".reveal");
+
+
+        // MOBILE NAVIGATION
+
+        function closeMenu() {
+
+            navLinks.classList.remove("show");
+
+            menuBtn.setAttribute("aria-expanded", "false");
+
+            menuBtn.setAttribute("aria-label", "Open navigation menu");
+
+            menuBtn.textContent = "☰";
+
+        }
+
+        menuBtn.addEventListener("click", () => {
+
+            const isOpen = navLinks.classList.toggle("show");
+
+            menuBtn.setAttribute("aria-expanded", String(isOpen));
+
+            menuBtn.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuBtn.textContent = isOpen ? "✕" : "☰";
+
+        });
+
+
+        // CLOSE MENU AFTER NAVIGATION
+
+        navItems.forEach(link => {
+
+            link.addEventListener("click", closeMenu);
+
+        });
+
+
+        // CLOSE MENU WITH ESCAPE KEY
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape") {
+                closeMenu();
+            }
+
+        });
+
+
+        // CLOSE MOBILE MENU WHEN CLICKING OUTSIDE
+
+        document.addEventListener("click", event => {
+
+            const clickedInsideMenu =
+                navLinks.contains(event.target) ||
+                menuBtn.contains(event.target);
+
+            if (!clickedInsideMenu) {
+                closeMenu();
+            }
+
+        });
+
+
+        // SCROLL REVEAL ANIMATION
+
+        const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        if (
+            "IntersectionObserver" in window &&
+            !reduceMotion
+        ) {
+
+            const revealObserver = new IntersectionObserver(entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("active");
+
+                        revealObserver.unobserve(entry.target);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.12
+            });
+
+            revealElements.forEach(element => {
+                revealObserver.observe(element);
+            });
+
+        } else {
+
+            revealElements.forEach(element => {
+                element.classList.add("active");
+            });
+
+        }
+
+
+        // ACTIVE NAVIGATION HIGHLIGHTING
+
+        if ("IntersectionObserver" in window) {
+
+            const sectionObserver = new IntersectionObserver(entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        navItems.forEach(link => {
+
+                            const isActive =
+                                link.getAttribute("href") ===
+                                "#" + entry.target.id;
+
+                            link.classList.toggle("active", isActive);
+
+                        });
+
+                    }
+
+                });
+
+            }, {
+                rootMargin: "-25% 0px -65% 0px"
+            });
+
+            sections.forEach(section => {
+                sectionObserver.observe(section);
+            });
+
+        }
+
+
+        // BACK TO TOP BUTTON
+
+        window.addEventListener("scroll", () => {
+
+            if (window.scrollY > 400) {
+
+                backToTop.classList.add("show");
+
+            } else {
+
+                backToTop.classList.remove("show");
+
+            }
+
+        }, {
+            passive: true
+        });
+
+
+        backToTop.addEventListener("click", () => {
+
+            window.scrollTo({
+                top: 0,
+                behavior: reduceMotion ? "instant" : "smooth"
+            });
+
+        });
+
+
+        // COPYRIGHT YEAR
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        // HANDLE RESPONSIVE MENU ON RESIZE
+
+        window.addEventListener("resize", () => {
+
+            if (window.innerWidth > 700) {
+                closeMenu();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
